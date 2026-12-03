@@ -27,7 +27,7 @@
 
 </td>
 <td width="35%" align="center">
-<img src="https://avatars.githubusercontent.com/u/192629397?v=4" width="180" alt="Tarun's GitHub avatar">
+<img src="./Gemini_Generated_Image_rrsg60rrsg60rrsg.png" width="180" alt="Tarun's GitHub avatar">
 </td>
 </tr>
 </table>
